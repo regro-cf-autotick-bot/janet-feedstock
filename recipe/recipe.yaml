@@ -1,6 +1,6 @@
 context:
   name: janet
-  version: "1.40.1"
+  version: "1.42.1"
   soname: "1.39"
 
 recipe:
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/janet-lang/janet/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e7fdcb7ccc83a3be6181f7d7d71f0ea027a000e0eefe9bba3b8373c05eb5764a
+  sha256: 2391f8c6565742dad1c5e8872ad1d570b64a239d5d1ef11a188fc6b400457a04
   patches:
     - null-terminate.patch
     - disable-symlink.patch
